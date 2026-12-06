@@ -6,23 +6,23 @@ public class Caneta {
     boolean tampada;
 
     void status(){
-        System.out.println("MODELO: " + this.modelo);
-        System.out.println("COR: " + this.cor);
-        System.out.println("PONTA: " + this.ponta);
-        System.out.println("CARGA: " + this.carga);
-        System.out.println("TAMPADA: " + this.tampada);
+        System.out.println("MODELO: " + modelo);
+        System.out.println("COR: " + cor);
+        System.out.println("PONTA: " + ponta);
+        System.out.println("CARGA: " + carga);
+        System.out.println("TAMPADA: " + tampada);
     }
 
     void tampar(){
-        this.tampada = true;
+        tampada = true;
     }
 
     void destampar(){
-        this.tampada = false;
+        tampada = false;
     }
 
     void rabiscar(){
-        if (this.tampada){
+        if (tampada){
             System.out.println("Caneta tampada. Não pode rabiscar!");
         } else {
             System.out.println("Caneta destampada. Pode rabiscar! :)");
