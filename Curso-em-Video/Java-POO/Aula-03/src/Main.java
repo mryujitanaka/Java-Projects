@@ -5,7 +5,7 @@ public class Main {
 
         caneta.modelo = "BIC Cristal";
         caneta.cor = "Azul";
-        //caneta.ponta = 0.5;
+        // caneta.ponta = 0.5;
         caneta.carga = true;
 
         caneta.destampar();
