@@ -9,6 +9,12 @@ public class Caneta {
     private boolean carga;
     private boolean tampada;
 
+    // Constructor - valores / ações padrões para inicialização do programa
+    public Caneta() {
+        this.tampar();
+    }
+
+    // Getters & Setters - modelo
     public String getModelo() {
         return modelo;
     }
@@ -16,6 +22,7 @@ public class Caneta {
         this.modelo = modelo;
     }
 
+    // Getters & Setters - cor
     public String getCor() {
         return cor;
     }
@@ -23,6 +30,7 @@ public class Caneta {
         this.cor = cor;
     }
 
+    // Getters & Setters - ponta
     public double getPonta() {
         return ponta;
     }
@@ -30,6 +38,7 @@ public class Caneta {
         this.ponta = ponta;
     }
 
+    // Getters & Setters - carga
     public boolean isCarga() {
         return carga;
     }
@@ -37,11 +46,19 @@ public class Caneta {
         this.carga = carga;
     }
 
+    // Getters & Setters - tampada
     public boolean isTampada() {
         return tampada;
     }
     public void setTampada(boolean tampada) {
         this.tampada = tampada;
+    }
+
+    public void tampar(){
+        this.tampada = true;
+    }
+    public void destampar(){
+        this.tampada = false;
     }
 
     public void status(){
@@ -50,5 +67,13 @@ public class Caneta {
         System.out.println("PONTA: " + getPonta());
         System.out.println("CARGA: " + isCarga());
         System.out.println("TAMPADA: " + isTampada());
+    }
+
+    public void rabiscar() {
+        if (tampada) {
+            System.out.println("Caneta tampada. Não pode rabiscar! :(");
+        } else {
+            System.out.println("Caneta destampada. Pode rabiscar! :)");
+        }
     }
 }
