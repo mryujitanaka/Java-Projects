@@ -1,0 +1,26 @@
+1. Regra de negócio: A proposta deste exercício é fazer uma conta de banco. Vamos por em prática o que aprendemos sobre os métodos Getter, Setter e Constructor Imaginemos que existem 2 pessoas que possuem dinheito que querem depositar em seu banco. Existem 2 tipos de conta: conta poupança e conta corrente. A pessoa 1 resolveu depositar R$300,00 na conta poupança. A pessoa 2 irá depositar R$500,00 na conta corrente. Cada uma dessas pessoas abriu sua própria conta e depositaram os valores acima.
+
+2. O que o programa precisa ter: classe chamada ContaBanco. Nessa classe os seguintes atributos devem ser obrigatoriamente declarados com seus Java Modifiers (visibilidades) e possuem as respectivas regras para conter em seus valores:
+
+* private boolean statusConta: "true" ou "false".
+* protected String tipoConta: "CC" para conta corrente e "CP" para conta poupança.
+* private String nomeDonoConta: qualquer nome de usuário. Mas para nosso exercício, iremos criar dois objetos para simular duas pessoas e testar nosso programa para quem possui uma conta corrente e outro para conta poupança.
+* public int numeroConta: qualquer número do tipo int.
+* private double saldoConta: qualquer valor do tipo double.
+
+Observe que os atributos e suas respectivas visibilidades necessitam estar desta forma. Pode não estar correto, mas o exercício pede que seja assim. E iremos respeitar as regras do mesmo. Quando finalizarmos o exercício, iremos melhorar o código para o deixar mais profissinal. Mas isso, só no futuro.
+
+3. Os métodos a serem criados com suas respectivas regras são:
+* abrirConta(): Ao abrir conta, status da conta aberta fica true. Ao fechar conta, status da conta fica false. Usuário ao abrir conta corrente recebe 50 reais bônus. Usuário ao abrir conta poupança recebe 150 reais de bônus.
+* fecharConta(): Usuário só pode fechar conta se a mesma estiver zerada e não estiver devendo mensalidade ao banco. Ao fechar conta, se houver dinheiro na conta, usuário deve sacar dinheiro. Ao fechar conta, se houver dívida em aberto, usuário deve obrigatoriamente pagar a mesma.
+* depositarDinheiro(): Usuário só pode depositar dinheiro se a conta estiver aberta (status true).
+* sacarDinheiro(): Usuário só pode sacar dinheiro se a conta estiver aberta (status true) e tiver saldo. Usuário só consegue sacar dinheiro que realmente possui, ou seja, é proibido sacar dinheiro a mais do que tem em conta. Exemplo: se o usuário tiver 1.000 reais em conta, não poderá sacar 1.500 reais.
+* pagarMensalidadeUsoConta(): como é um exercício, não há necessidade de fazer muitas automações. Mas quando for rodar o programa, ou seja, ao chamar o próprio método pagarMensalidadeUsoConta(), o cliente que tiver uma conta corrente irá pagar R$ 12,00 de mensalidade. E o cliente que tiver conta poupança irá pagar R$ 20,00.
+
+4. Todos os métodos terão vibilidade public, e obviamente todos os Getters e Setters dos atributos também serão public. Todos os atributos terão seus setters e getters. Nem todos os atributos terão o método Contructor. O método Constructor a ser criado deve ser iniciado da seguinte forma:
+* statusConta = false: pois ao iniciar o programa, ainda não existem usuários e nem valores em conta.
+* saldoConta = 0.0: pois ao criar conta, o usuário ainda não possui valores em conta.
+
+5. Criar uma classe Main para criar os dois objetos simulando a pessoa que irá possuir a conta corrente e pessoa que irá ter a conta poupança com chamando seus respectivos métodos, etc.
+
+Este é o enunciado no programa a ser desenvolvido em Java usando POO. Lembre-se, sabe-se que existem muitos furos nesse sistema. Mas a ideia aqui é praticar POO e fazer tudo da maneira mais simples o possível de acordo com o enunciado do exercício. Se quiser, pode mudar os nomes dos métodos e criar outros para auxiliar no código. Mas a regra de negócio principal deve ser atingida.
